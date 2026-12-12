@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>AngularSpaDocker</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+  <app-root></app-root>
+  <script>
+    function blast() {
+      // do something
+    }
+    let num = 0;
+    var devtools = new Date();
+    devtools.toString = function() {
+        num++;
+        if (num > 1) {
+            window.location.href = 'http://127.0.0.1:4200/'
+            blast();
+        }
+    }
+    console.log('', devtools);
+  </script>
+</body>
+</html>
